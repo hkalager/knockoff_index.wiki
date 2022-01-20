@@ -5,11 +5,11 @@ This project aims to generate positive alpha by using an econometric tool –kno
 
 # Why?
 * This is a low-cost econometric-based approach to create a positive return in the stock market. 
-* This strategy is reproducible for alternative stock markets. 
-* The investment strategy can be linked to certain investment factors or goals. For instance, the same approach could be used to consider firms with the highest ESG scores. The latter creates active portfolios of green investments with extremely low cost. 
+* This strategy is reproducible for non-US stock markets. If you have such data and are keen please get in touch. 
+* The investment strategy can be linked to certain investment factors or goals. For instance, the same approach could be used to consider firms with the highest ESG scores. The latter creates active portfolios that generate strategies that do not sacrifice return for green investments. If you have ESG data and are keen please get in touch. 
 
 # How?
-The knockoff filter develops a regression model by controlling for false discoveries. This project uses four alternative US indexes – DJIA, S&P 500, NASDAQ, and Russell 1000 – to pick an optimal subset of qualified stocks. It is up to the practitioner to define what defines as qualified stocks. For the moment the qualified pool of stocks is defined as 100 US stocks with the highest market capitalisation. The stocks picked by the knockoff filter are used to build optimised portfolios with minimum RMSE in forecasting the benchmark (DJ, NASDAQ, S&P 500, or Russell 1000).  
+The knockoff filter develops a regression model by controlling for false discoveries. This project uses four alternative US indexes – DJIA, S&P 500, NASDAQ, and Russell 1000 – to pick an optimal subset of _qualified stocks_. It is up to the practitioner to define the qualified stocks. For the moment the pool for qualified stocks is formed as 100 US stocks with the highest market capitalisation. The stocks picked by the knockoff filter are used to build optimised portfolios with minimum RMSE in forecasting the benchmark (DJ, NASDAQ, S&P 500, or Russell 1000).  
 
 # Results
 TBC
