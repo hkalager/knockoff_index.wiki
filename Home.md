@@ -11,7 +11,7 @@ This project aims to generate positive alpha by using an econometric tool –kno
 
 # How?
 The knockoff filter develops a regression model by controlling for false discoveries. This project uses four alternative US indexes – DJIA, S&P 500, NASDAQ, and Russell 1000 – to pick an optimal subset of _qualified stocks_. It is up to the practitioner to define the qualified stocks. For the moment the pool for qualified stocks is formed as 50 US stocks with the highest book-to-market. The stocks picked by the knockoff filter are used to build optimised portfolios with minimum portfolio variance. 
-![Flowchart of analysis](https://github.com/hkalager/knockoff_index/blob/hkalager-images/knockoff_index.png)
+![Flowchart of analysis](https://github.com/hkalager/knockoff_index/blob/hkalager-images/knockoff_index28012022.png)
 
 
 # Deployment
