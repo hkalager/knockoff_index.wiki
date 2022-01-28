@@ -21,6 +21,7 @@ See the codes and the accompanying read me file for a step-by-step guide to repl
 NEW>>> Details of selected equities for each testing period (calendar years 1996-2021) are accessible under folder "Portfolios". 
 
 # Backtest results
-Coming soon.
+The figure below shows the value of a portfolio worth $100 portfolio on 31 December 1995 over backtest period. All portfolios are equal-weight.
+![portfolio backtested vs benchmarks](https://github.com/hkalager/knockoff_index/blob/hkalager-images/knockoffs_1996_2020.PNG)
 
 
