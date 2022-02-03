@@ -17,7 +17,7 @@ The knockoff filter develops a regression model by controlling for false discove
 See the codes and the accompanying read me file for a step-by-step guide to replicate the results. 
 
 # Portfolios
-* You can now access the [2022 Portfolio here](https://github.com/hkalager/knockoff_index/blob/069df926a3619d4c783f82fbb000f118532b21c3/Portfolios/portfolio_2022_btm_Russel-1000.csv)
+* You can now access the [2022 Portfolio here](https://github.com/hkalager/knockoff_index/blob/main/Portfolios/portfolio_2022_btm_Russel-1000.csv)
 
 * Historical portfolios for calendar years from 1996 to 2021 are accessible under folder "Portfolios". 
 
