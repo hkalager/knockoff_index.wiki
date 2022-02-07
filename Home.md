@@ -20,6 +20,7 @@ See the codes and the accompanying read me file for a step-by-step guide to repl
 * You can now access 2022 portfolios for  [Russell 1000 here](https://github.com/hkalager/knockoff_index/blob/main/Portfolios/portfolio_2022_btm_Russel-1000.csv), [S&P500 here](https://github.com/hkalager/knockoff_index/blob/main/Portfolios/portfolio_2022_btm_SP-500.csv), and [DJIA here](https://github.com/hkalager/knockoff_index/blob/main/Portfolios/portfolio_2022_btm_DJ.csv)
 
 * Historical portfolios for calendar years from 1996 to 2021 are accessible under folder "Portfolios". 
+* A guidance for reading portfolios is provided in folder "Portfolios" and [in this ReadMe file](https://github.com/hkalager/knockoff_index/blob/main/Portfolios/ReadMe.md)
 
 ** All portfolios are in CSV format.
 
