@@ -1,5 +1,7 @@
 Welcome to the knockoff_index wiki!
 
+### This page needs revising. 
+
 # What?
 This project aims to generate positive alpha by using an econometric tool –knockoff filter as in [Barber and Candes (2015)](https://www.jstor.org/stable/43818570). The practitioner shall set a fundamental factor (say book-to-market ratio) to select 50 US stocks as candidates to construct active portfolios. The portfolios are based on analysis of the past 10 years performance and rebalanced annually. The performance of portfolios are measured by excess return (relative to effective funds rate) and are tracked over 1996-2020. 
 
